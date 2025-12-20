@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+
+<!-- =============================================================  CABEÇA DO HTML -->
+
+<html lang="pt-BR">
+
+  <head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> AUXILIIF </title>
+    <meta name="AUXILIIF" content=" Página de auxílio para estudantes dos Institutos Federais com criação de Cronogramas de Estudos ">
+
+<!-- LINK DO HTML COM CSS -->
+    <link rel="stylesheet" href="script/Index.css">
+
+<!-- FAV ICON-->
+    <link rel="icon" href="img/IFPB-Logo.png" type="image/x-icon">
+
+  </head>
+  
+  <body class="paginaauxiliif">
+
+<!-- ============================================================= CORPO DO HTML -->
+
+<!-- ============================================================= BARRA DE NAVEGAÇÃO PRINCIPAL (ABAIXO) -->
+
+    <nav>
+
+      <img id="logo" src="img/AUXILIIF-LOGO.png" height="60" width="200">
+
+      <button data-page="Sobre"> Sobre </button>
+      <button data-page="Tutorial"> Tutorial </button>
+      <button data-page="Cronogramas"> Gerar Cronogramas </button>
+      <button data-page="Cadastro"> Fazer Cadastro </button>
+      <button data-page="Login"> Fazer Login </button>
+
+    </nav>
+
+<!-- ============================================================= PÁGINA SOBRE (ABAIXO) -->
+    
+    <main>
+
+    <section id="Sobre" class="page active"> 
+
+      <div class="sobrepagina">
+
+        <h1> Sobre a Página </h1>
+
+        <p> A aplicação WEB "AuxiliIF", é um site feito por estudantes, para estudantes dos Institutos Federais, com 
+          o intuito de ajudar os discentes de cursos técnicos a organizarem sua rotina com base nos cronogramas especiais 
+          que você pode fazer e baixar aqui na nossa aplicação! os arquivos feitos aqui podem ser baixados no formato de sua preferência. 
+        </p>
+
+      </div>
+
+      <div class="sobrenos">
+
+        <div id="jean">
+
+          <img src="img/jean-icon.png" height="150" width="150">
+
+          <h1> Jean Walter </h1>
+
+          <p> Olá! meu nome é Jean, sou um desenvolvedor de jogos indies, iniciando no 
+            mercado. Gosto de criar arte e adoro ouvir músicas melancólicas. Desenvolvi 
+            meu interesse por aplicações WEB ao longo da minha jornada no IF. </p>
+
+        </div>
+
+        <div id="eyshila">
+
+          <img src="img/eyshila-icon.jpg" height="150" width="150">
+
+          <h1> Eyshila Morgana </h1>
+
+          <p> Me chamo Morgana, sou estudante do IFPB. Gosto de ouvir 
+            músicas, jogos, leitura e assistir a filmes. Estou focada em
+            seguir os estudos e alcançar os meus objetivos. </p>
+
+        </div>
+
+        <div id="arlindo">
+
+          <img src="img/arlindo-icon.jpg" height="150" width="150">
+
+          <h1> Arlindo Franklim </h1>
+
+          <p> Me chamo Arlindo Franklim, sou programador em Java. Gosto de ler, ouvir músicas e programar. 
+            Minha paixão pela área de informática se intensificou após ingressar no IFPB. Atualmente, faço 
+            parte de um projeto de pesquisa voltado para o desenvolvimento de um aplicativo Android. </p>
+
+        </div>
+
+      </div>
+      
+    </section>
+
+<!-- ============================================================= PÁGINA TUTORIAL (ABAIXO) -->
+
+    <section id="Tutorial" class="page">
+
+      <div class="carousel">
+
+        <div class="carousel-images">
+
+          <img src="img/1metodo.png" class="slide active" />
+          <img src="img/2metodo.png" class="slide" />
+
+        <div class="flash"> </div>
+
+        </div>
+        
+      </div>
+
+      <div id="setas">
+
+        <img src="img/seta-esquerda.png" class="arrowleft" height="40px" width="40px">
+
+        <img src="img/seta-direita.png" class="arrowright" height="40px" width="40px">
+
+      </div>
+
+    </section>
+
+<!-- ============================================================= PÁGINA CRONOGRAMAS (ABAIXO) -->
+ 
+    <section id="Cronogramas" class="page">
+
+      <div class="Cronogramas-container">
+
+      <div class="container">
+
+        <div id="titulo1">
+
+        <h1>Calendário com Post-its</h1>
+
+        </div>
+
+        <button id="prevBtn"> <img src="img/seta-esquerda.png" height="50px" width="50px"> </button>
+
+        <div class="calendar" id="calendar"> <div class="day" data-day="1"></div> </div>
+
+        <button id="nextBtn"> <img src="img/seta-direita.png" height="50px" width="50px"> </button>
+
+        <div id="flashCalendar"> </div>
+      
+      </div>
+
+      <div id="note-area"></div>
+
+      <div class="controles">
+
+        <input type="color" id="note-color" value="#fffb7d" />
+
+        <input type="text" id="note-text" placeholder="Digite o conteúdo do post-it" />
+
+        <button id="create-note">Criar Post-it</button>
+
+        <button id="delete-note">Excluir Post-it Selecionado</button>
+        
+      </div>
+
+      
+      <div id="gerarCronograma">
+
+      <h1 id="titulo2">Cronograma de Estudo</h1>
+
+      <form id="formCronograma">
+
+        <label for="periodo">Qual parte do dia é melhor para você estudar?</label>
+
+          <select id="periodo" required>
+          <option value="" disabled selected>Escolha uma opção</option>
+          <option value="manha">Manhã</option>
+          <option value="tarde">Tarde</option>
+          <option value="noite">Noite</option>
+
+        </select>
+
+        <label>Digite até 5 disciplinas que você tem mais dificuldade:</label>
+
+          <div id="disciplinas">
+
+            <input type="text" name="disciplina" placeholder="Disciplina 1" required />
+            <input type="text" name="disciplina" placeholder="Disciplina 2" />
+            <input type="text" name="disciplina" placeholder="Disciplina 3" />
+            <input type="text" name="disciplina" placeholder="Disciplina 4" />
+            <input type="text" name="disciplina" placeholder="Disciplina 5" />
+
+          </div>
+
+        <button type="submit">Gerar Cronograma</button>
+
+      </form>
+
+      <div id="calendarioContainer" style="display:none;">
+
+        <button id="downloadBtn">Baixar Cronograma como JPG</button>
+
+        <div id="calendario"></div>
+  
+      </div>
+
+      </div>
+
+      </div>
+
+      <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+
+    </section>
+
+<!-- ============================================================= PÁGINA DE CADASTRO (ABAIXO) -->
+
+    <section id="Cadastro" class="page">
+
+      <div class="divcadastro">
+
+        <h1>Cadastre-se</h1>
+
+        <br>
+
+        <input class="input1" type="text" placeholder="Nome de Usuário" id="cadastro-usuario">
+        <p class="obs">utilize pontos (.) e underlines (_).</p>
+
+        <br>
+
+        <input class="input2" type="email" placeholder="Email" id="cadastro-email">
+
+        <br><br>
+
+        <input class="input3" type="password" placeholder="Senha" id="cadastro-senha">
+        <p class="obs">utilize uma letra maiúscula, números e caracteres especiais.</p>
+
+        <br>
+
+        <button onclick="verificarCadastro()">Criar conta</button>
+
+        <br><br>
+            
+        <p class="cadastro">Já tem uma conta? <a class="cadastre-se" href="#" id="link-entrar">Entre</a></p>
+            
+      </div>
+
+    </section>
+
+<!-- ============================================================= PÁGINA DE LOGIN (ABAIXO) -->
+
+    <section id="Login" class="page"> 
+
+      <div class="classlogin">
+
+        <h1>Login</h1>
+
+        <br>
+
+        <input class="input1" type="text" placeholder="Usuário" id="usuario">
+
+        <br><br>
+
+        <input class="input2" type="password" placeholder="Senha" id="senha">
+
+        <br><br>
+
+        <button onclick="verificarLogin(event)">Entrar</button>
+
+        <br> <br>
+
+        <p class="cadastro">Não tem uma conta? <a class="cadastre-se" href="#" id="link-cadastrar">Cadastre-se</a></p>
+      
+      </div>
+
+    </section>
+
+    </main>
+
+<!-- LINK DO HTML COM JS-->
+
+    <script src="script/Index.js"></script>
+
+  </body>
+
+</html>

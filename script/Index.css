@@ -1,0 +1,1198 @@
+/* 
+      !     !     !     !     !     !     !     !     !     !     !     !     !     !
+TODAS AS FONTES UTILIZADAS NESTA APLICAÇÃO WEB SÃO 100% GRATUITAS (FREE-ROYALTY) E PODEM
+SER USADAS NO NOSSO PROJETO ACADÊMICO (PROJETO SEM FINS LUCRATIVOS)
+      !     !     !     !     !     !     !     !     !     !     !     !     !     !
+*/
+
+/* =============================================================================== PÁGINA SOBRE */
+
+#Sobre {
+
+  height: 300vh;
+
+  user-select: none;
+
+}
+
+.Sobre {
+
+  display: flex;
+  justify-content: center;
+
+  height: 300vh;
+  overflow-x: hidden;
+
+}
+
+.sobrepagina {
+
+  position: absolute;
+  z-index: 1;
+
+  left: 200px;
+  margin-top: 120px;
+  height: 230px;
+  width: 500px;
+
+  text-align: justify;
+  
+  background-color: white;
+  box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.9);
+
+  border: none;
+  border-radius: 10px;
+
+}
+
+.sobrepagina h1 {
+
+  font-family: 'Fonte2';
+  text-align: center;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  color: white;
+  background-color: blueviolet;
+
+  width: 100%;
+  padding-top: 10px;
+  margin-top: 0;
+  padding-bottom: 10px;
+
+  border: none;
+  border-radius: 10px 10px 0px 0px;
+
+}
+
+.sobrepagina p {
+
+  font-family: 'Fonte1';
+  padding: 15px;
+  text-align: justify;
+
+}
+
+#jean h1 {
+
+  font-family: 'Fonte2';
+  text-align: justify;
+  white-space: nowrap;
+
+  position: relative; bottom: 50px; left: 300px;
+
+}
+
+#jean p {
+
+  font-family: 'Fonte1';
+
+  padding: 15px;
+
+  text-align: justify;
+  text-justify: inter-word;
+
+  width: 400px;
+  min-height: 300px;
+
+  position: relative; top: 125px; left: 175px;
+
+}
+
+#jean img {
+
+  border-radius: 50%;
+  box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.9);
+  margin-left: 150px;
+
+}
+
+@keyframes mover-pontos {
+  from {
+    background-position: right top;
+  }
+  to {
+    background-position: left bottom;
+  }
+}
+
+#jean {
+
+  background-color: rgb(255, 255, 255);
+
+  z-index: 1;
+  position: absolute; top: 500px; right: 0; left: 0;
+  display: flex;
+  align-items: center;
+
+  box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.9);
+
+  height: 200px;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+
+  transition: transform 0.2s ease-in-out;
+  will-change: transform;
+
+  background-image: radial-gradient(circle, #000000a4 1px, transparent 1px);
+  background-size: 20px 20px;
+  animation: mover-pontos 90s linear infinite;
+
+}
+
+#jean:hover {
+
+  transform: scale(1.1);
+
+}
+
+#eyshila h1 {
+
+  font-family: 'Fonte2';
+  text-align: justify;
+  white-space: nowrap;
+
+  position: relative; bottom: 50px; right: 700px;
+
+}
+
+#eyshila p {
+
+  font-family: 'Fonte1';
+
+  padding: 15px;
+
+  text-align: justify;
+  text-justify: inter-word;
+
+  width: 400px;
+  min-height: 300px;
+
+  position: relative; top: 125px; left: 175px;
+
+}
+
+#eyshila img {
+
+  border-radius: 50%;
+  box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.9);
+  margin-left: 150px;
+
+}
+
+#eyshila {
+
+  background-color: rgb(255, 255, 255);
+
+  z-index: 1;
+  position: absolute; top: 900px; right: 0; left: 0;
+  display: flex;
+  align-items: center;
+
+  box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.9);
+
+  height: 200px;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+
+  transition: transform 0.2s ease-in-out;
+  will-change: transform;
+
+  background-image: radial-gradient(circle, #000000a4 1px, transparent 1px);
+  background-size: 20px 20px;
+  animation: mover-pontos 90s linear infinite;
+
+}
+
+#eyshila:hover {
+
+  transform: scale(1.1);
+
+}
+
+#arlindo h1 {
+
+  font-family: 'Fonte2';
+  text-align: justify;
+  white-space: nowrap;
+
+  position: relative; bottom: 50px; left: 300px;
+
+}
+
+#arlindo p {
+
+  font-family: 'Fonte1';
+
+  padding: 15px;
+
+  text-align: justify;
+  text-justify: inter-word;
+
+  width: 400px;
+  min-height: 300px;
+
+  position: relative; top: 125px; left: 175px;
+
+}
+
+#arlindo img {
+
+  border-radius: 50%;
+  box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.9);
+  margin-left: 150px;
+
+}
+
+#arlindo {
+
+  background-color: rgb(255, 255, 255);
+
+  z-index: 1;
+  position: absolute; top: 1300px; right: 0; left: 0;
+  display: flex;
+  align-items: center;
+
+  box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.9);
+
+  height: 200px;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+
+  transition: transform 0.2s ease-in-out;
+  will-change: transform;
+
+  background-image: radial-gradient(circle, #000000a4 1px, transparent 1px);
+  background-size: 20px 20px;
+  animation: mover-pontos 90s linear infinite;
+
+}
+
+#arlindo:hover {
+
+  transform: scale(1.1);
+
+}
+
+/* =============================================================================== PÁGINA SOBRE */
+
+
+
+
+
+/* =============================================================================== PÁGINA GERAR CRONOGRAMAS */
+
+#gerarCronograma button {
+
+  font-family: 'Fonte2';
+
+}
+
+#Cronogramas {
+
+  font-family: 'Times New Roman', Times, serif;
+  background: none;
+
+  height: 400vh;
+
+  user-select: none;
+
+}
+
+.container {
+
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  top: 200px;
+
+  gap: 20px;
+
+}
+
+#titulo1 {
+
+  position: absolute;
+  z-index: 5;
+
+  font-family: 'Fonte3';
+  font-size: 20px;
+  bottom: 150px;
+
+  background: none;
+  color: white;
+
+  text-align: center;
+
+}
+
+.container button img,
+.container button {
+
+  transition: transform 0.3s ease;
+
+  border: 2px, black;
+  border-radius: 50%;
+
+}
+
+.container button {
+
+  position: relative;
+
+  background: none;
+
+}
+
+.container button:hover {
+
+  transform: scale(1.2);
+
+}
+
+.calendar {
+  
+  position: absolute;
+  margin-top: 300px;
+
+  height: 560px;
+  width: 750px;
+
+  display: grid;
+  grid-template-columns: repeat(7, 100px);
+
+  align-items: center;
+  justify-content: center;
+
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.9);
+
+  user-select: none;
+
+}
+
+.day {
+
+  position: relative;
+
+  height: 75px;
+  width: 75px;
+
+  background: #e0e0e0;
+  text-align: center;
+  border-radius: 5px;
+
+  margin: 15px;
+
+}
+
+#flashCalendar {
+
+  position: absolute;
+  margin-top: 300px;
+
+  height: 560px;
+  width: 750px;
+
+  gap: 10px;
+  justify-content: center;
+
+  border-radius: 10px;
+
+  background: white;
+  opacity: 0;
+  pointer-events: none;
+
+  transition: opacity 0.3s ease;
+  z-index: 1;
+
+}
+
+#nextBtn {
+
+  z-index: 4;
+
+  top: 150px;
+  left: 400px;
+
+  user-select: none;
+
+}
+
+#prevBtn {
+
+  z-index: 4;
+
+  top: 150px;
+  right: 400px;
+
+  user-select: none;
+
+}
+
+@keyframes fundoarea {
+  from {
+    background-position: top right;
+  }
+  to {
+    background-position: bottom left;
+  }
+}
+
+#note-area {
+
+  position: relative;
+  left: 150px;
+
+  z-index: 4;
+
+  display: grid;
+  justify-content: center;
+  align-items: center;
+
+  border: none;
+  border-radius: 10px;
+
+  height: 250px;
+  width: 100px;
+
+  box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.9);
+
+  background-image:
+    linear-gradient(90deg, #00000041 1px, transparent 1px),
+    linear-gradient(0deg, #00000041 1px, transparent 1px),
+    linear-gradient(135deg, #ffffff, #ffffff);
+  background-size: 20px 20px, 20px 20px, 100% 100%;
+  background-repeat: repeat, repeat, no-repeat;
+  background-position: 0 0, 0 0, center;
+
+  animation: fundoarea 90s linear infinite;
+
+}
+
+.note {
+
+  z-index: 99;
+
+  width: 60px;
+  height: 60px;
+
+  background-color: yellow;
+  border-radius: 5px;
+  border: 2px solid transparent;
+
+  cursor: grab;
+
+}
+
+.note.selected {
+
+  border-color: red;
+
+}
+
+.controles {
+
+  z-index: 4;
+  position: relative;
+
+  top: 400px;
+  display: flex;
+  justify-content: center;
+
+  user-select: none;
+
+}
+
+.controles button {
+
+  font-family: 'Fonte1';
+  font-size: 40px;
+
+  box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.9);
+  background: white;
+  border: none;
+  border-radius: 10px;
+  color: black;
+  cursor: pointer;
+
+  margin-left: 20px;
+  margin-right: 20px;
+
+  transition: background-color 0.5s ease, transform 0.2s ease-in-out;
+  will-change: transform;
+
+}
+
+.controles button:hover {
+
+  transform: scale(1.1);
+
+}
+
+.controles #note-text {
+
+  height: 60px;
+  width: 300px;
+  border-radius: 10px;
+
+}
+
+.controles #note-color {
+
+  background: none;
+  border: solid 3px white;
+  border-radius: 50%;
+  width: 75px;
+  height: 50px;
+
+}
+
+#gerarCronograma {
+
+  z-index: 5;
+  position: relative;
+  top: 400px;
+
+}
+
+#gerarCronograma h1 {
+
+  font-family: 'Fonte3';
+  font-size: 40px;
+
+  background: none;
+  color: white;
+
+  text-align: center;
+  
+}
+
+#gerarCronograma form {
+
+  max-width: 500px;
+  margin: 0 auto 30px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+
+}
+
+#gerarCronograma label {
+
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+
+}
+
+#gerarCronograma select, input[type="text"] {
+
+  width: 100%;
+  padding: 8px;
+  margin-top: 6px;
+  box-sizing: border-box;
+
+}
+
+#disciplinas {
+
+  margin-top: 10px;
+
+}
+
+#disciplinas input {
+
+  margin-bottom: 6px;
+
+}
+
+#gerarCronograma button {
+
+  position: relative;
+  display: flex;
+  justify-content: center;
+
+  font-family: 'Fonte1';
+  font-size: 40px;
+
+  background: white;
+  border: none;
+  border-radius: 10px;
+  color: black;
+  cursor: pointer;
+
+  margin-left: 20px;
+  margin-right: 20px;
+
+  transition: background-color 0.5s ease, transform 0.2s ease-in-out;
+  will-change: transform;
+
+}
+
+#gerarCronograma button:hover {
+
+  transform: scale(1.1);
+
+}
+
+#gerarCronograma button:disabled {
+
+  background-color: #999;
+  cursor: not-allowed;
+
+}
+
+#calendarioContainer {
+
+  max-width: 900px;
+  margin: 0 auto;
+
+}
+
+#downloadBtn {
+  
+  display: block;
+  margin: 20px auto 40px auto;
+  background-color: #388e3c;
+
+}
+
+#calendario {
+
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 10px;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+
+}
+
+#formCronograma {
+
+  font-family: 'Fonte1';
+
+}
+
+#downloadBtn {
+
+  position: relative;
+
+
+}
+
+.dia {
+
+  background: #e3f2fd;
+  border-radius: 6px;
+  padding: 10px;
+  min-height: 100px;
+  display: flex;
+  flex-direction: column;
+
+}
+
+.dia .numero {
+
+  font-weight: bold;
+  margin-bottom: 6px;
+
+}
+
+.materia {
+
+  background: #bbdefb;
+  color: #0d47a1;
+  border-radius: 4px;
+  padding: 4px 6px;
+  margin-top: 2px;
+  font-size: 0.9em;
+  flex-grow: 1;
+
+}
+
+.header-dia {
+
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 10px;
+  grid-column: span 7;
+
+}
+
+/* =============================================================================== PÁGINA GERAR CRONOGRAMAS */
+
+
+
+
+
+/* =============================================================================== PÁGINA TUTORIAL */
+
+#Tutorial {
+
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  top: 200px;
+
+  user-select: none;
+
+}
+
+.carousel {
+
+  position: relative;
+
+  width: 500px;
+  height: 300px;
+  margin: auto;
+
+}
+
+.carousel-images {
+
+  position: absolute;
+
+  height: 100%;
+  width: 100%;
+
+}
+
+.carousel-images img {
+
+  border: white, solid, 2px;
+  border-radius: 30px;
+
+}
+
+.slide {
+
+  position: absolute;
+
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+
+}
+
+.slide.active {
+
+  opacity: 1;
+
+}
+
+#setas {
+
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+
+.arrowleft, .arrowright {
+
+  position: relative;
+
+  z-index: 5;
+  transform: translateY(-50%);
+
+  cursor: pointer;
+  transition: transform 0.3s ease;
+
+  border: solid, 0px;
+  border-radius: 50%;
+
+  height: 40px;
+  width: 40px;
+
+}
+
+.arrowleft {
+
+  right: 270px;
+  bottom: 150px;
+
+}
+
+.arrowright {
+
+  left: 270px;
+  bottom: 150px;
+
+}
+
+.arrowleft:hover,
+.arrowright:hover {
+
+  transform: translateY(-50%) scale(1.2);
+
+}
+
+.flash {
+
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: white;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+  z-index: 1;
+
+  border: white, solid, 2px;
+  border-radius: 30px;
+
+}
+
+/* =============================================================================== PÁGINA TUTORIAL */
+
+
+
+
+
+/* =============================================================================== LOGIN E CADASTRO */
+
+.Cadastro,
+.Login    {
+
+  overflow: hidden;
+  height: 200vh;
+
+  display: flex;
+  justify-content: center;
+
+  user-select: none;
+  
+}
+
+#Cadastro h1,
+#Login h1 {
+
+  font-family: 'Fonte1';
+
+}
+
+
+#Cadastro button,
+#Login button {
+
+  font-family: 'Fonte1';
+  font-size: 17px;
+
+}
+
+.cadastro {
+
+  text-align: center;
+
+}
+
+#Login {
+
+  box-shadow: 5px 5px 15px rgba(27, 17, 34, 0.7);
+  border-radius: 15px;
+  color: black;
+  background-color: rgb(255, 255, 255);
+
+  position: absolute;
+  top: 370px;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 30px;
+
+  width: 300px;
+
+}
+
+.divcadastro {
+
+  position: absolute;
+  top: 325px;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 30px;
+
+  border-radius: 15px;
+  color: black;
+  box-shadow: 5px 5px 15px rgba(27, 17, 34, 0.7);
+  background-color: rgb(255, 255, 255);
+
+  font-size: 15px;
+
+}
+
+.divcadastro button {
+
+  background-color: blueviolet;
+  border: none;
+  padding: 15px;
+  width: 100%;
+  border-radius: 10px;
+  color: rgb(255, 255, 255);
+  transition: transform 0.3s ease, background-color 0.3s ease;
+
+}
+
+.input1 {
+
+  background-color: rgb(226, 226, 226);
+  padding: 15px;
+  border: none;
+  outline: none;
+  font-size: 15px;
+  width: 250px;
+
+}
+
+.input2 {
+
+  background-color: rgb(226, 226, 226);
+  padding: 15px;
+  border: none;
+  outline: none;
+  font-size: 15px;
+  width: 270px;
+
+}
+
+.input3 {
+
+  background-color: rgb(226, 226, 226);
+  padding: 15px;
+  border: none;
+  outline: none;
+  font-size: 15px;
+  width: 270px;
+
+}
+
+.classlogin button {
+
+  background-color: blueviolet;
+  border: none;
+  padding: 15px;
+  width: 100%;
+  border-radius: 10px;
+  color: rgb(255, 255, 255);
+  transition: transform 0.3s ease, background-color 0.3s ease;
+
+}
+
+.classlogin button:hover {
+
+  background-color: rgb(170, 106, 230);
+  cursor: pointer;
+  transform: scale(1.05);
+
+}
+
+.obs {
+
+  color: rgb(37, 37, 37);
+  font-size: 12px;
+  width: 250px;
+
+}
+
+.cadastre-se {
+
+  color: blueviolet;
+
+}
+
+.obs {
+
+  color: rgb(119, 119, 119);
+
+}
+
+/* =============================================================================== LOGIN E CADASTRO */
+
+
+
+
+
+/* =============================================================================== CSS GERAL */
+
+.paginaauxiliif {
+
+  user-select: none;
+
+  display: flex;
+  justify-content: center;
+
+  height: 100vh;
+
+}
+
+::-webkit-scrollbar {
+
+  display: none;
+
+}
+
+.page {
+
+  display: none;
+  position: absolute;
+  top: 60px;
+  left: 0;
+  width: 100%;
+  opacity: 0;
+  transform: translateX(30px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+  pointer-events: none;
+  z-index: 0;
+
+}
+
+.page.active {
+
+  display: block;
+  opacity: 1;
+  transform: translateX(0);
+  pointer-events: auto;
+  z-index: 1;
+
+}
+
+.page.exiting {
+
+  opacity: 0;
+  transform: translateX(-30px);
+  pointer-events: none;
+  z-index: 0;
+
+}
+
+/* CUSTOMIZAÇÃO DA CLASSE "BOTÕES" */
+
+nav button {
+
+  height: 50px;
+  width: 100px;
+
+  font-family: 'Fonte1';
+  font-size: 15px;
+
+  display: inline-block;
+  justify-content: center;
+
+  background: rgba(255, 255, 255, 0);
+  border: none;
+  border-radius: 10px;
+
+  cursor: pointer;
+  transition: background-color 0.5s ease, transform 0.2s ease-in-out;
+  will-change: transform;
+
+  margin-left: 20px;
+  margin-right: 20px;
+
+}
+
+nav button:hover {
+
+  background-color: rgb(147, 67, 228);
+  transform: scale(1.1);
+
+}
+
+/* CUSTOMIZAÇÃO DO CORPO HTML */
+
+@keyframes fundopagina {
+  from {
+    background-position: top;
+  }
+  to {
+    background-position: bottom;
+  }
+}
+
+html body {
+
+  background-image:
+    radial-gradient(circle, #ffffff2a 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(86, 9, 158), rgb(52, 13, 88), rgb(86, 9, 158));
+  background-size: 20px 20px, 100% 100%;
+
+  animation: fundopagina 90s linear infinite;
+
+}
+
+/* CUSTOMIZAÇÃO DA BARRA SUPERIOR QUE CONSTITUI OS BOTÕES "SOBRE", "TUTORIAL" E "GERAR CRONOGRAMAS" */
+
+@keyframes fundobarra {
+  from {
+    background-position: top right;
+  }
+  to {
+    background-position: bottom left;
+  }
+}
+
+nav {
+
+  z-index: 2;
+
+  box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.9);
+
+  font: white;
+
+  background-image:
+    linear-gradient(90deg, #00000041 1px, transparent 1px),
+    linear-gradient(0deg, #00000041 1px, transparent 1px),
+    linear-gradient(135deg, #ffffff, #ffffff);
+  background-size: 20px 20px, 20px 20px, 100% 100%;
+  background-repeat: repeat, repeat, no-repeat;
+  background-position: 0 0, 0 0, center;
+
+  animation: fundobarra 90s linear infinite;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  position: fixed;
+
+  width: 900px;
+  height: 75px;
+  border: 2px, rgb(255, 255, 255);
+  border-radius: 10px;
+
+}
+
+/* ESTILOS DE FONTES PARA A PÁGINA */
+
+@font-face {
+  font-family: 'Fonte1';
+  src: url('../font/Coolvetica.otf') format('opentype');
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: 'Fonte2';
+  src: url('../font/Roboto-Bold.ttf') format('truetype');
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: 'Fonte3';
+  src: url('../font/Superjoyful.ttf') format('truetype');
+  font-weight: 900;
+}
